@@ -26,3 +26,14 @@ The file **start.py** starts the webapplication. The directory `webserver/templa
 
 This directory includes the source code of the RESTful webservice. It is implemented in the programming language Python using the framework **Flask**.
 
+### prototype internal
+
+![Prototype internal](https://github.com/hcocos/Prototype_Socket/blob/master/images/Prototype_Internal.JPG)
+
+In the picture above you can see the following appliances:
+
+* 24 Watt USB-Powersupply for Raspberry Pi and Relay Card
+* Button for sequiential operation of sockets 
+* GPIO-Ports of Raspberry Pi attached to Input of the  Relay Card 
+* Main Switch for System
+
